@@ -1,0 +1,11 @@
+# Direct runtime dependencies. Install this project itself with: pip install -e .
+matplotlib>=3.8
+numpy>=1.26
+opencv-python-headless>=4.9
+Pillow>=10.0
+torch>=2.2
+torchvision>=0.17
+
+# Optional E(2)-steerable baseline (cluster setup):
+# pip install escnn==1.0.11 --no-deps
+# Do not install lie_learn or py3nj; the trainer supplies compatibility shims.

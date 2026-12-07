@@ -1,0 +1,46 @@
+{
+  "dataset": "outex_tc10_r",
+  "representations": [
+    "spatial_cartesian",
+    "spatial_ordinarypolar",
+    "spatial_logpolar",
+    "fourier_cartesian",
+    "fourier_ordinarypolar",
+    "fourier_logpolar"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "image_size": 224,
+  "epochs": 300,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "rotation_degrees": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180
+  ],
+  "translations": [
+    [
+      0,
+      0
+    ]
+  ],
+  "exact_roll_bins": [
+    0
+  ],
+  "experiment": "outex_representations_224_v1"
+}

@@ -1,0 +1,148 @@
+{
+  "uiuc": {
+    "image_count": 1000,
+    "image_bytes_sha256": "1f10abccd6db80131570503f68bc6a1b2443d873d20ae0834f23f585f25ea1f6",
+    "channels": 1
+  },
+  "dtd": {
+    "image_count": 5640,
+    "image_bytes_sha256": "945e93aedf36797258441dc18d437d5b97a3449e6bda3711f37d126b0bfa399f",
+    "channels": 3,
+    "labels_sha256": {
+      "train1.txt": "0a720c85ea6b52b7135a1b1dce63b58b2812a26be225e655b4903692c9380c81",
+      "val1.txt": "d56398f98866f45708ae10a648bc0d88f2b4e7090b6ee4dec788d2b9a249d962",
+      "test1.txt": "47e3ed1b45fbefab549bde8f817be9edbc745519c4fd2174de53181fadf8d43d",
+      "train2.txt": "3180ebb9518aea221c1d3180da4c99dff61a5a5203108a1056963f65e285793f",
+      "val2.txt": "594182fe8b98f4687c0fd85a294c18c019e5e5a3298946628279f2296aa23aff",
+      "test2.txt": "697a5e3d30a0d05fd6d9f490a3d798dac8197405085b555c2ff4c709ca588abe",
+      "train3.txt": "ac4648b55cf630809272dc32ca66a4e52ff2b0a12bd1960de90fcdd815b0055d",
+      "val3.txt": "2f889121a04e678019cb0ed7c3d2f53d3993f7f33580e1b2e6cc7b4526e96ed0",
+      "test3.txt": "ccd8278b810b177b4ce54b6bce57a74feffaee3951beba2005e2086b286c26a1",
+      "train4.txt": "181428ccc2d72d7077d8b537355f733164f31fbbec22ce2130e183ee4ea65f73",
+      "val4.txt": "c4a30444f256fe85421d20024e1528802088fb012ccb576169b3fd9606cae0e7",
+      "test4.txt": "d5df8ad72ad55fec230609dfca49ab83439fc07be0a42007b99e635d9e5231c9",
+      "train5.txt": "0e67db1473acb62abf6de19cbeea7568c78e7bd9f9f55951e3835de1156b5743",
+      "val5.txt": "62cd76a4a01656864db6806a60e9f5295bcaf06dd9ef0d137988e06f7b21dedc",
+      "test5.txt": "70942580c09d690aed07e5f72528fc3d1850d32c6f4544b3c18db0e7a2e9d305",
+      "train6.txt": "fc2045ed1bf8b6e93b5e2ca5afee5576ecf6c785cec46a9fb34878e23604b648",
+      "val6.txt": "2540d93b93340e227b95e7b6bbc603e40735f9519b87dc8187752821d638b4d3",
+      "test6.txt": "7d29a4bcb4e4f843d021a1f361b6a657fd814a60cdc4015810d368f6fa528ebc",
+      "train7.txt": "138cd1165be45f1e3db723797fdf7897d328e8dacb32bddcdc57d2001a541e89",
+      "val7.txt": "ba4ced2180b5987fe96b3f906f32d4378705c2eccdec1c6be4cdde60959127da",
+      "test7.txt": "e1be88d5f2976c2c85769c6977244f07a203c501fcbbb4a32069d30410726665",
+      "train8.txt": "acfa1a4f50f7bb1631b4a3e662845a80256cef742cabd0ff3ec6d113d02ea709",
+      "val8.txt": "a0658322d2e1a5ec6fb28b3435eefce4700b1baa02885014d34280059f3f6267",
+      "test8.txt": "5f8f07a060ef31c4f274e2dfb4ea6fab96b15f3638602c309ffc07e17f74fc26",
+      "train9.txt": "e2fdb25cf9d05f9a549dbb64c57adf2fd2f2f6f5997af740436bc1be307d1c14",
+      "val9.txt": "344ef25d71c56cda15900e52bf3d0e2f095bcfcb33a6d59b01f7aefe0df873f9",
+      "test9.txt": "eff22626fa83a8f44b4b964fa8a904b1f9b7ec213a87851ac06956b5c91779b6",
+      "train10.txt": "00c41ca0f400d6a9e5520512dba82e1d0113683c9caee789f1b46451a112a5cc",
+      "val10.txt": "b21046677e968402f5f29bffff64491f835eceee584ee478c0a7b768126b8af5",
+      "test10.txt": "7e7ca379001ccb6ece70a4d6771f479d8744f056bc161a1de0a1c7c8d31cb6ad"
+    },
+    "screened_test_counts": [
+      1870,
+      1872,
+      1874,
+      1874,
+      1873,
+      1870,
+      1871,
+      1872,
+      1870,
+      1867
+    ]
+  },
+  "kth": {
+    "image_count": 4752,
+    "image_bytes_sha256": "17747e6b7c5b5f4a4b054bd789494ebfc153a8da3cb8793d69b15827f836670b",
+    "channels": 3
+  },
+  "outex": {
+    "image_count": 4320,
+    "image_bytes_sha256": "ad4c391e7bdd4f93c5e402759a5dd41f25da2dd1507004ed853892f86ac84bf8",
+    "channels": 1
+  },
+  "eurosat": {
+    "image_count": 27000,
+    "image_bytes_sha256": "9fb9f0298982ef237bbe8e95c8fe219cc11be00091619fb54a2554056b9f1698",
+    "channels": 3,
+    "class_counts": {
+      "AnnualCrop": 3000,
+      "Forest": 3000,
+      "HerbaceousVegetation": 3000,
+      "Highway": 2500,
+      "Industrial": 2500,
+      "Pasture": 2000,
+      "PermanentCrop": 2500,
+      "Residential": 3000,
+      "River": 2500,
+      "SeaLake": 3000
+    },
+    "split_class_counts": {
+      "train": {
+        "Residential": 1863,
+        "Highway": 1505,
+        "HerbaceousVegetation": 1799,
+        "PermanentCrop": 1481,
+        "SeaLake": 1827,
+        "River": 1460,
+        "Pasture": 1195,
+        "Forest": 1787,
+        "Industrial": 1492,
+        "AnnualCrop": 1791
+      },
+      "val": {
+        "Highway": 499,
+        "SeaLake": 564,
+        "AnnualCrop": 613,
+        "PermanentCrop": 481,
+        "Pasture": 409,
+        "Residential": 583,
+        "Industrial": 507,
+        "River": 511,
+        "Forest": 605,
+        "HerbaceousVegetation": 628
+      },
+      "test": {
+        "Forest": 608,
+        "SeaLake": 609,
+        "AnnualCrop": 596,
+        "Highway": 496,
+        "Residential": 554,
+        "Industrial": 501,
+        "PermanentCrop": 538,
+        "River": 529,
+        "HerbaceousVegetation": 573,
+        "Pasture": 396
+      }
+    },
+    "archive_url": "https://zenodo.org/records/7711810/files/EuroSAT_RGB.zip",
+    "archive_md5": "f46e308c4d50d4bf32fedad2d3d62f3b",
+    "split_url": "https://huggingface.co/datasets/torchgeo/eurosat/resolve/1ce6f1bfb56db63fd91b6ecc466ea67f2509774c/",
+    "split_sha256": {
+      "train": "1c1d2e855f95deee605a3d992f914d113fddbecf422ec61648057d029a37d695",
+      "val": "b385741f31daa9f1250cf1e1fe03adfab394e1172e0693df40141af004f60330",
+      "test": "cf37948894c12bd953930ff54ee9b7abf0b31478abb8d25fd2c6c721db74c592"
+    }
+  },
+  "cifar10": {
+    "archive_url": "https://www.cs.toronto.edu/~kriz/cifar-10-binary.tar.gz",
+    "verified_download_url": "https://storage.googleapis.com/mirror.tensorflow.org/www.cs.toronto.edu/~kriz/cifar-10-binary.tar.gz",
+    "archive_md5": "c32a1d4ab5d03f1284b67883e8d87530",
+    "archive_sha256": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+    "archive_bytes": 170052171,
+    "files_sha256": {
+      "batches.meta.txt": "558e74b5e208382e186da55784b4bac2cd52e558448e1b5800990fdb28ed8033",
+      "data_batch_1.bin": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+      "data_batch_2.bin": "a591ca11fa1708a91ee40f54b3da4784ccd871ecf2137de63f51ada8b3fa57ed",
+      "data_batch_3.bin": "bbe8596564c0f86427f876058170b84dac6670ddf06d79402899d93ceea26f67",
+      "data_batch_4.bin": "014e562d6e23c72197cc727519169a60359f5eccd8945ad5a09d710285ff4e48",
+      "data_batch_5.bin": "755304fc0b379caeae8c14f0dac912fbc7d6cd469eb67a1029a08a39453a9add",
+      "readme.html": "4d1c3fb199d6a183ae03f5162b469d7bc04edf2fad9547bd5f224271d52f98e5",
+      "test_batch.bin": "8e2eb146ae340b09e24670f29cabc6326dba54da8789dab6768acf480273f65b"
+    },
+    "records_sha256": "ddbceb173b6894094fd808fc2873331c118487f08b83fac30c5cc9a8292cd788",
+    "partitions_sha256": "90675331ed80b5738d5f9011a9ef48c30411bea5d499d6712af2e322a7bae613"
+  }
+}

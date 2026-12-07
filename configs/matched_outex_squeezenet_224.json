@@ -1,0 +1,79 @@
+{
+  "dataset": "outex_tc10_r",
+  "representations": [
+    "spatial_linearpolar"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "image_size": 224,
+  "epochs": 150,
+  "batch_size": 32,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "rotation_degrees": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180
+  ],
+  "translations": [
+    [
+      0,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      -4,
+      0
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      -4
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      -8,
+      0
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      -8
+    ]
+  ],
+  "exact_roll_bins": [
+    0,
+    1,
+    7,
+    28,
+    56,
+    84,
+    112
+  ],
+  "experiment": "outex_squeezenet_224_v1"
+}

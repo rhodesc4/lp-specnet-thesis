@@ -1,0 +1,43 @@
+{
+  "dataset": "1200tex",
+  "color_mode": "rgb",
+  "backbones": [
+    "lpspecnet",
+    "squeezenet1_1",
+    "resnet18"
+  ],
+  "representations": [
+    "spatial_cartesian",
+    "spatial_ordinarypolar",
+    "spatial_logpolar",
+    "fourier_cartesian",
+    "fourier_ordinarypolar",
+    "fourier_logpolar"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "image_size": 128,
+  "epochs": 300,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "rotation_degrees": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180
+  ],
+  "experiment": "1200tex_full_rgb_128_v1"
+}

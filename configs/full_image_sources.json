@@ -1,0 +1,41 @@
+{
+  "1200tex": {
+    "counts": {
+      "primary_test": 240,
+      "test": 240,
+      "train": 720,
+      "val": 240
+    },
+    "image_bytes_sha256": "49ba4ff0cec23d5df8620ba72166b8bbe55657e346aebdaad70ddbc42fc99b41",
+    "split_file": "1200tex_leaf_v1.csv",
+    "split_sha256": "f29f00a9b4daf627557fff09a6f861bf504d27fbd6c65748a628b0480b6bb97f"
+  },
+  "aid": {
+    "counts": {
+      "primary_test": 2000,
+      "test": 2000,
+      "train": 6000,
+      "val": 2000
+    },
+    "image_bytes_sha256": "9b7726522c4834345f70d59bfc00b734299fffac275d891f44d7b821e372ee3f",
+    "published_list_sha256": {
+      "test": "84b08edcfd4d34bc62340ff0aebc0e07426865323bfd6c38868dc2bc8c70111b",
+      "train": "807a725d2c07c77c0fd3014b341825f76aacfb47bd90485f8c222502945d4149",
+      "val": "b1bdacc9f5a406715b2b1e40648e5d4bc8929cadde4646c2fc5b2e3b6a3ead21"
+    },
+    "source": "https://huggingface.co/datasets/isaaccorley/aid/tree/e6767964e40f567a18eac6e6ca5fce397e4ce411",
+    "split_file": "aid_published_v1.csv",
+    "split_sha256": "7da2c93e2dac6178f8768d4e92cf25609c5148245a81cab93196af606c1fdf63"
+  },
+  "ucmerced": {
+    "counts": {
+      "primary_test": 419,
+      "test": 420,
+      "train": 1260,
+      "val": 420
+    },
+    "image_bytes_sha256": "78cb2b17dd3323cc8d9d17222d1bb2596ddcca81238b355702b92502f3abe15e",
+    "split_file": "ucmerced_published_v1.csv",
+    "split_sha256": "3972017648293034996128f372800782338f9bb70a8b97651eb1e956a8b754d3"
+  }
+}

@@ -1,0 +1,65 @@
+#python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+#datasets and archives
+/data/
+KTH-TIPS2-b/
+KTH-TIPS2-b.zip
+UIUCTex_merged/
+/Splited/
+/Splitted/
+Outex_TC_00010/
+Outex-TC-00010/
+dtd/
+
+#checkpoints and experiment output
+*.pt
+*.pth
+*.out
+*.err
+logs/
+plots/
+wandb/
+results_equivariant/
+
+#generated or local caches
+_slurms_source/
+dsp_features*.json
+!cache/dsp_features.json
+textures/
+textures_processed/
+mystery_textures/
+mystery_textures_processed/
+.ipynb_checkpoints/
+
+#OS files
+.DS_Store
+Thumbs.db
+
+# New matched-study artifacts (keep only directory guides)
+/runs/*
+!/runs/README.md
+/results/*
+!/results/README.md
+/incoming/
+/exports/
+.pytest_cache/
+
+# Supplied local research/review documents, not the code release
+/mainpaper.pdf
+/SupplementaryResults.pdf
+/review.rtf
+/RESEARCH_AUDIT_AND_CVPR_STRATEGY.md
+
+# Local thesis sources, drafts and presentation files
+/thesis_latex/
+/thesis_latex_overleaf.zip
+/Thesis Presentation*.pdf
+/*dissertation_Template*.docx
+/notes.md
+/outputs/
+/work/

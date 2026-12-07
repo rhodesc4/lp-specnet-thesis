@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lp-specnet"
+version = "0.1.0"
+description = "Research code for LP-SpecNet texture classification experiments"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "opencv-python-headless>=4.9",
+    "Pillow>=10.0",
+    "torch>=2.2",
+    "torchvision>=0.17",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
