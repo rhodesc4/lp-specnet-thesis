@@ -32,10 +32,6 @@ python -m unittest discover -s tests -p 'test_native_representations.py' -v
 
 ## Reproducing the experiments
 
-Obtain each dataset separately. Choose a guide below for the source, partitions and training commands. Replace example paths and Slurm settings with your own. The dated guides describe individual experiments at the time they ran.
+The [experiment guide](docs/MATCHED_EXPERIMENT.md) walks through one dataset and lists the configurations for all ten. It also covers the component comparisons, training on Slurm and generating figures.
 
-- [Outex, KTH-TIPS2-b, UIUC and DTD](docs/NATIVE_REPRESENTATION_STUDY.md) · [EuroSAT](docs/EUROSAT_RGB_64.md) · [CIFAR-10](docs/CIFAR10_RGB_32.md)
-- [1200Tex, UC Merced and AID](docs/FULL_IMAGE_MATRIX.md) · [MalwareBazaar grouped splits](docs/MALWARE_GROUPED_MATRIX.md)
-- [Component comparisons and Slurm jobs](slurm/README.md) · [Transfer and analysis](tools/README.md)
-
-Study configurations live in `configs/`. Training writes logs and checkpoints to `runs/` and predictions, metrics and plots to `results/`. Use the same checkout from preparation through evaluation because each study records source hashes. Datasets, trained weights and individual predictions are excluded from this repository.
+Datasets, checkpoints and individual predictions are excluded. The archived scripts in `reproduce/` and `figures/` predate the thesis.
